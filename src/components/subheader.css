@@ -1,0 +1,33 @@
+.box3{
+    width: 900px;
+    height: 900px;
+}
+
+.weatherGrid {
+  text-align: center;
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 40px;
+  width: 90%;
+  margin-left: 300px;
+  margin-right: auto;
+}
+
+
+.weatherCard {
+  background: rgba(255, 255, 255, 0.15);
+  width: 160px;
+  height: 200px;
+  backdrop-filter: blur(8px);
+  border-radius: 15px;
+  padding: 18px;
+  text-align: center;
+  color: white;
+  transition: 0.3s;
+}
+
+.weatherCard:hover {
+  transform: scale(1.05);
+  background: rgba(255, 255, 255, 0.25);
+}

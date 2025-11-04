@@ -1,0 +1,12 @@
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(
+    180deg,
+    #0b5b84 0%,
+    #0a3b63 40%,
+    #0b2852 70%,
+    #071e44 100%
+  );
+  min-height: 100vh;
+}
